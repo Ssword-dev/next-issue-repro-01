@@ -1,0 +1,20 @@
+{
+	"$schema": "../../node_modules/nx/schemas/project-schema.json",
+	"name": "@foo/bar",
+
+	"root": "packages/foo-bar",
+	"sourceRoot": "packages/foo-bar/src",
+
+	"projectType": "library",
+	"metadata": {
+		"description": "A foo bar library."
+	},
+
+	"release": {
+		"version": {
+			"manifestRootsToUpdate": ["dist/{projectRoot}"],
+			"currentVersionResolver": "git-tag",
+			"fallbackCurrentVersionResolver": "disk"
+		}
+	}
+}

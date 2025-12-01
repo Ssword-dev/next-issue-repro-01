@@ -38,6 +38,4 @@
 	"eslint.options": {
 		"overrideConfigFile": "eslint.config.mjs"
 	},
-
-	"task.runOnStartup": "dev"
 }
